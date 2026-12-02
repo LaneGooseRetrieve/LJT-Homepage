@@ -8,6 +8,6 @@ date: 2023-01-02
 venue: 'NeurIPS 2023'
 authors: 'Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He'
 citation: >-
-  Jinghan Zhang, Shiqi Chen, Junteng Liu, and Junxian He. (2023). "Composing Parameter-Efficient Modules with Arithmetic Operations." <i>NeurIPS 2023</i>.
+  Jinghan Zhang, Shiqi Chen, Junteng Liu, and Junxian He. (2023). &quot;Composing Parameter-Efficient Modules with Arithmetic Operations.&quot; <i>NeurIPS 2023</i>.
 ---
 Composing Parameter-Efficient Modules with Arithmetic Operations (NeurIPS 2023). Co-author: Junteng Liu.
